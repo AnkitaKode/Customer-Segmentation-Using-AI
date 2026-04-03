@@ -1,0 +1,22 @@
+# Normalize line endings
+* text=auto
+
+# Python files
+*.py text eol=lf
+
+# Jupyter notebooks
+*.ipynb text
+
+# CSV files (treat as text for diffs)
+*.csv text diff
+
+# Images (binary files)
+*.png binary
+*.jpg binary
+*.jpeg binary
+
+# Markdown
+*.md text
+
+# Ignore whitespace in diffs
+*.py diff=python
